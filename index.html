@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çakır Emlak - Ana Sayfa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-icerik">
+            <a href="index.html" class="logo">Çakır Emlak</a>
+            <nav>
+                <a href="index.html" class="aktif">Ana Sayfa</a>
+                <a href="products.html">İlanlar</a>
+                <a href="about.html">Hakkımızda</a>
+                <a href="cart.html">Seçilenler (<span id="liste-sayac">0</span>)</a>
+                <a href="checkout.html">Randevu & Teklif</a>
+                <a href="contact.html">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="banner">
+            <h1>Çakır Emlak Gayrimenkul Danışmanlığı</h1>
+            <p>Muhammed Can Çakır güvencesiyle satılık müstakil evler, modern villalar ve yatırımlık konut seçeneklerini inceleyebilirsiniz.</p>
+            <br>
+            <a href="products.html" class="btn">Tüm Konut İlanlarını Gör</a>
+        </div>
+
+        <div class="sayfa-baslik">
+            <h1>Öne Çıkan Konutlar</h1>
+        </div>
+
+        <div class="ilan-grid">
+            <div class="ilan-kart">
+                <div>
+                    <img src="images/ev1.jpg" alt="4+1 Modern Cam Cepheli Villa">
+                    <div class="ilan-baslik">4+1 Modern Cam Cepheli Villa</div>
+                    <div class="ilan-konum">Yeşilvadi Bölgesi</div>
+                    <div class="ilan-ozellik">4+1 | 280 m²</div>
+                </div>
+                <div class="ilan-alt">
+                    <span class="ilan-fiyat">9.850.000 TL</span>
+                    <button class="btn" onclick="listeyeEkle(1)">Listeye Ekle</button>
+                </div>
+            </div>
+            <div class="ilan-kart">
+                <div>
+                    <img src="images/ev2.jpg" alt="3+1 Verandalı Müstakil Ev">
+                    <div class="ilan-baslik">3+1 Verandalı Müstakil Ev</div>
+                    <div class="ilan-konum">Bahçelievler Mahallesi</div>
+                    <div class="ilan-ozellik">3+1 | 165 m²</div>
+                </div>
+                <div class="ilan-alt">
+                    <span class="ilan-fiyat">5.400.000 TL</span>
+                    <button class="btn" onclick="listeyeEkle(2)">Listeye Ekle</button>
+                </div>
+            </div>
+            <div class="ilan-kart">
+                <div>
+                    <img src="images/ev3.jpg" alt="4+2 Geniş Balkonlu Çelik Villa">
+                    <div class="ilan-baslik">4+2 Geniş Balkonlu Çelik Villa</div>
+                    <div class="ilan-konum">Yenişehir Mevkii</div>
+                    <div class="ilan-ozellik">4+2 | 240 m²</div>
+                </div>
+                <div class="ilan-alt">
+                    <span class="ilan-fiyat">7.650.000 TL</span>
+                    <button class="btn" onclick="listeyeEkle(3)">Listeye Ekle</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            Çakır Emlak — Muhammed Can Çakır | Web Programlama Final Projesi
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çakır Emlak - Satılık İlanlar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-icerik">
+            <a href="index.html" class="logo">Çakır Emlak</a>
+            <nav>
+                <a href="index.html">Ana Sayfa</a>
+                <a href="products.html" class="aktif">İlanlar</a>
+                <a href="about.html">Hakkımızda</a>
+                <a href="cart.html">Seçilenler (<span id="liste-sayac">0</span>)</a>
+                <a href="checkout.html">Randevu & Teklif</a>
+                <a href="contact.html">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="sayfa-baslik">
+            <h1>Satılık Konut İlanları</h1>
+        </div>
+
+        <div class="ilan-grid">
+            <div class="ilan-kart">
+                <div>
+                    <img src="images/ev1.jpg" alt="4+1 Modern Cam Cepheli Villa">
+                    <div class="ilan-baslik">4+1 Modern Cam Cepheli Villa</div>
+                    <div class="ilan-konum">Yeşilvadi Bölgesi</div>
+                    <div class="ilan-ozellik">4+1 | 280 m² — Geniş bahçeli, yüksek tavanlı, çift katlı ve panoramik cam cepheli modern villa.</div>
+                </div>
+                <div class="ilan-alt">
+                    <span class="ilan-fiyat">9.850.000 TL</span>
+                    <button class="btn" onclick="listeyeEkle(1)">Listeye Ekle</button>
+                </div>
+            </div>
+            <div class="ilan-kart">
+                <div>
+                    <img src="images/ev2.jpg" alt="3+1 Verandalı Müstakil Ev">
+                    <div class="ilan-baslik">3+1 Verandalı Müstakil Ev</div>
+                    <div class="ilan-konum">Bahçelievler Mahallesi</div>
+                    <div class="ilan-ozellik">3+1 | 165 m² — Ahşap kolonlu ön verandası ve çatı katı penceresi bulunan sıcak aile evi.</div>
+                </div>
+                <div class="ilan-alt">
+                    <span class="ilan-fiyat">5.400.000 TL</span>
+                    <button class="btn" onclick="listeyeEkle(2)">Listeye Ekle</button>
+                </div>
+            </div>
+            <div class="ilan-kart">
+                <div>
+                    <img src="images/ev3.jpg" alt="4+2 Geniş Balkonlu Çelik Villa">
+                    <div class="ilan-baslik">4+2 Geniş Balkonlu Çelik Villa</div>
+                    <div class="ilan-konum">Yenişehir Mevkii</div>
+                    <div class="ilan-ozellik">4+2 | 240 m² — Çift kanatlı geniş planı ve ferah üst kat balkonuyla modern çelik konstrüksiyon villa.</div>
+                </div>
+                <div class="ilan-alt">
+                    <span class="ilan-fiyat">7.650.000 TL</span>
+                    <button class="btn" onclick="listeyeEkle(3)">Listeye Ekle</button>
+                </div>
+            </div>
+            <div class="ilan-kart">
+                <div>
+                    <img src="images/ev4.jpg" alt="2+1 Verandalı Müstakil Bungalow">
+                    <div class="ilan-baslik">2+1 Verandalı Müstakil Bungalow</div>
+                    <div class="ilan-konum">Merkez Mahallesi</div>
+                    <div class="ilan-ozellik">2+1 | 125 m² — Tek katlı, ön basamaklı verandası ve bakımlı bahçesiyle pratik müstakil konut.</div>
+                </div>
+                <div class="ilan-alt">
+                    <span class="ilan-fiyat">4.250.000 TL</span>
+                    <button class="btn" onclick="listeyeEkle(4)">Listeye Ekle</button>
+                </div>
+            </div>
+            <div class="ilan-kart">
+                <div>
+                    <img src="images/ev5.jpg" alt="5+2 Çift Garajlı Lüks Villa">
+                    <div class="ilan-baslik">5+2 Çift Garajlı Lüks Villa</div>
+                    <div class="ilan-konum">Göl Kenarı Prestij Bölgesi</div>
+                    <div class="ilan-ozellik">5+2 | 380 m² — Çift araçlık kapalı garajı, taş duvarlı peyzajı ve geniş yaşam alanlarıyla lüks malikane.</div>
+                </div>
+                <div class="ilan-alt">
+                    <span class="ilan-fiyat">14.500.000 TL</span>
+                    <button class="btn" onclick="listeyeEkle(5)">Listeye Ekle</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            Çakır Emlak — Muhammed Can Çakır | Web Programlama Final Projesi
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

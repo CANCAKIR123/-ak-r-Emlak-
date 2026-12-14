@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çakır Emlak - Seçilen İlanlar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-icerik">
+            <a href="index.html" class="logo">Çakır Emlak</a>
+            <nav>
+                <a href="index.html">Ana Sayfa</a>
+                <a href="products.html">İlanlar</a>
+                <a href="about.html">Hakkımızda</a>
+                <a href="cart.html" class="aktif">Seçilenler (<span id="liste-sayac">0</span>)</a>
+                <a href="checkout.html">Randevu & Teklif</a>
+                <a href="contact.html">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="sayfa-baslik">
+            <h1>Seçilen Konut İlanları</h1>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>İlan Başlığı</th>
+                    <th>Konum</th>
+                    <th>Fiyat</th>
+                    <th>İşlem</th>
+                </tr>
+            </thead>
+            <tbody id="sepet-govde">
+                <tr><td colspan="4">Yükleniyor...</td></tr>
+            </tbody>
+        </table>
+
+        <div class="kutu">
+            <p><strong>Seçilen İlanların Toplam Değeri:</strong> <span id="genel-toplam">0 TL</span></p>
+            <br>
+            <a href="checkout.html" class="btn">Randevu ve Teklif Oluştur</a>
+            <button class="btn btn-ikincil" onclick="listeyiTemizle()">Listeyi Temizle</button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            Çakır Emlak — Muhammed Can Çakır | Web Programlama Final Projesi
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
