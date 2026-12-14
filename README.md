@@ -1,7 +1,7 @@
 # Çakır Emlak – Gayrimenkul İlan ve Randevu Web Sitesi
 
 Çakır Emlak, satılık konut ilanlarının görüntülenebildiği, ilanların seçilenler listesine eklenebildiği ve yerinde gösterim randevusu veya teklif talebi oluşturulabildiği bir web sitesi prototipidir.
-
+Canlı Site: https://cancakir123.github.io/-ak-r-Emlak-/
 ## Proje Bilgileri
 
 - **Proje Adı:** Çakır Emlak
